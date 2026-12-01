@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Official website of Zilla Parishad High School, Sunket. School information, announcements, academics and contact details.">
+<meta name="theme-color" content="#123b63">
+<title>ZPHS SUNKET | Official School Website</title>
+<style>
+:root{--navy:#123b63;--blue:#1769aa;--sky:#eaf4fb;--gold:#f2b544;--ink:#203040;--muted:#607080;--white:#fff;--line:#dce6ee;--green:#26734d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,"Noto Sans Telugu",sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+a{color:inherit}.topbar{background:#0b2945;color:#e9f3fb;padding:7px 5%;font-size:.88rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 3px 14px #0b29451a}
+.navwrap{max-width:1180px;margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:230px}.crest{width:48px;height:48px;border-radius:14px;background:linear-gradient(145deg,var(--navy),var(--blue));display:grid;place-items:center;color:white;font-weight:800;font-size:1rem;box-shadow:0 5px 12px #123b6330}
+.brand strong{display:block;color:var(--navy);font-size:1.05rem;line-height:1.2}.brand small{color:var(--muted);font-size:.72rem;letter-spacing:.08em}
+nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap}nav a{text-decoration:none;font-size:.9rem;font-weight:700;color:#34495e}nav a:hover{color:var(--blue)}
+.lang{border:1px solid var(--blue);background:#fff;color:var(--blue);padding:8px 13px;border-radius:22px;font-weight:700;cursor:pointer}
+.hero{background:linear-gradient(115deg,#0c2f50ed,#1769a9df),radial-gradient(circle at 80% 20%,#ffffff44,transparent 35%);color:#fff;padding:82px 22px 78px;overflow:hidden}
+.hero-inner{max-width:1120px;margin:auto;display:grid;grid-template-columns:1.35fr .65fr;gap:35px;align-items:center}
+.eyebrow{display:inline-block;background:#ffffff20;border:1px solid #ffffff55;border-radius:30px;padding:6px 13px;font-size:.82rem;letter-spacing:.06em}
+h1{font-size:clamp(2.2rem,5vw,4.2rem);line-height:1.08;margin:18px 0 12px;letter-spacing:-.03em}.hero p{font-size:1.12rem;color:#e2eff9;max-width:650px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-block;padding:12px 19px;border-radius:7px;text-decoration:none;font-weight:700;border:1px solid transparent}.btn-gold{background:var(--gold);color:#142b40}.btn-outline{border-color:#ffffff99;color:white}
+.hero-card{background:#ffffff13;border:1px solid #ffffff4d;border-radius:18px;padding:25px;backdrop-filter:blur(4px);text-align:center}.hero-card .big{font-size:3.3rem}.hero-card h3{margin:5px 0}.hero-card p{font-size:.92rem;margin:0}
+.quick{max-width:1080px;margin:-28px auto 0;padding:0 20px;position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.quick article{background:#fff;border:1px solid var(--line);border-radius:12px;padding:17px 19px;box-shadow:0 8px 24px #102f4b0d}.quick b{display:block;color:var(--navy)}.quick span{color:var(--muted);font-size:.9rem}
+section{padding:68px 22px}.container{max-width:1080px;margin:auto}.section-tag{color:var(--blue);font-weight:800;font-size:.78rem;text-transform:uppercase;letter-spacing:.12em}.section-title{font-size:clamp(1.7rem,3vw,2.35rem);color:var(--navy);margin:7px 0 12px;line-height:1.2}.lead{color:var(--muted);max-width:760px;margin-top:0}
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}.quote{background:var(--sky);border-left:4px solid var(--gold);padding:24px;border-radius:0 12px 12px 0;color:#24445f}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;margin-top:27px}.card{border:1px solid var(--line);border-radius:13px;padding:22px;background:white}.icon{width:43px;height:43px;border-radius:12px;background:var(--sky);display:grid;place-items:center;font-size:1.35rem}.card h3{color:var(--navy);margin:13px 0 6px}.card p{color:var(--muted);font-size:.94rem;margin:0}
+.soft{background:#f5f9fc}.head-card{display:flex;align-items:center;gap:22px;max-width:680px;background:#fff;border:1px solid var(--line);padding:23px;border-radius:14px;margin-top:22px}.avatar{width:76px;height:76px;flex:none;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#d8eafa,#a9cce8);color:var(--navy);font-weight:800;font-size:1.35rem}.head-card h3{margin:0;color:var(--navy)}.head-card p{margin:4px 0;color:var(--muted)}
+.notice{border:1px dashed #a8bfd1;border-radius:12px;padding:22px;background:#fff;color:var(--muted);margin-top:22px}.notice strong{color:var(--navy)}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}.gallery-slot{min-height:155px;border-radius:12px;background:linear-gradient(135deg,#eaf4fb,#d9e8f4);border:1px dashed #a7bfd1;display:grid;place-items:center;text-align:center;padding:18px;color:#46647e}.gallery-slot span{font-size:2rem;display:block}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px;margin-top:24px}.contact-box{background:#fff;border:1px solid var(--line);padding:22px;border-radius:13px}.contact-box h3{color:var(--navy);margin-top:0}.contact-box a{color:var(--blue);font-weight:700;text-decoration:none;overflow-wrap:anywhere}
+footer{background:#0b2945;color:#dceaf5;padding:30px 22px;text-align:center}footer strong{color:#fff}footer p{margin:5px 0;font-size:.9rem}
+.lang-te{display:none}.te .lang-en{display:none}.te .lang-te{display:initial}.te .block-en{display:none}.te .block-te{display:block}.block-te{display:none}
+@media(max-width:850px){.navwrap{flex-wrap:wrap}.navwrap nav{order:3;width:100%;gap:12px;overflow-x:auto;padding:5px 0}.hero-inner{grid-template-columns:1fr}.hero-card{display:none}.quick{grid-template-columns:1fr;margin-top:15px}.about-grid{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.topbar{justify-content:center;text-align:center}.brand{min-width:0}.brand strong{font-size:.94rem}nav a{white-space:nowrap;font-size:.82rem}.hero{padding:58px 20px}.cards,.gallery-grid,.contact-grid{grid-template-columns:1fr}.head-card{align-items:flex-start}.hero p{font-size:1rem}section{padding:52px 20px}}
+</style>
+</head>
+<body>
+<div class="topbar">
+ <span><span class="lang-en">Zilla Parishad High School · Sunket</span><span class="lang-te">జిల్లా పరిషత్ ఉన్నత పాఠశాల · సుంకెట్</span></span>
+ <span><span class="lang-en">Email:</span><span class="lang-te">ఇమెయిల్:</span> sunketzphs@gmail.com</span>
+</div>
+<header><div class="navwrap">
+ <a class="brand" href="#home"><div class="crest">ZP</div><div><strong>ZPHS SUNKET</strong><small><span class="lang-en">OFFICIAL SCHOOL WEBSITE</span><span class="lang-te">పాఠశాల అధికారిక వెబ్‌సైట్</span></small></div></a>
+ <nav aria-label="Main navigation">
+  <a href="#home"><span class="lang-en">Home</span><span class="lang-te">హోమ్</span></a>
+  <a href="#about"><span class="lang-en">About</span><span class="lang-te">మా గురించి</span></a>
+  <a href="#academics"><span class="lang-en">Academics</span><span class="lang-te">విద్య</span></a>
+  <a href="#staff"><span class="lang-en">Headmaster</span><span class="lang-te">ప్రధానోపాధ్యాయులు</span></a>
+  <a href="#updates"><span class="lang-en">Updates</span><span class="lang-te">ప్రకటనలు</span></a>
+  <a href="#contact"><span class="lang-en">Contact</span><span class="lang-te">సంప్రదించండి</span></a>
+ </nav>
+ <button class="lang" id="languageButton" type="button" aria-label="Switch language">తెలుగు</button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+ <div>
+  <span class="eyebrow"><span class="lang-en">LEARNING • GROWING • ACHIEVING</span><span class="lang-te">నేర్చుకుందాం • ఎదుగుదాం • సాధిద్దాం</span></span>
+  <h1><span class="lang-en">Welcome to<br>ZPHS SUNKET</span><span class="lang-te">ZPHS SUNKET<br>కు స్వాగతం</span></h1>
+  <p><span class="lang-en">A place to learn, discover and build a brighter future. We are committed to supporting every learner through education, values and opportunity.</span><span class="lang-te">విద్య, విలువలు మరియు అవకాశాల ద్వారా ప్రతి విద్యార్థి ఉజ్వల భవిష్యత్తుకు బాటలు వేయడానికి మేము కట్టుబడి ఉన్నాము.</span></p>
+  <div class="hero-actions"><a class="btn btn-gold" href="#about"><span class="lang-en">Explore Our School</span><span class="lang-te">మా పాఠశాల గురించి</span></a><a class="btn btn-outline" href="#contact"><span class="lang-en">Contact School</span><span class="lang-te">పాఠశాలను సంప్రదించండి</span></a></div>
+ </div>
+ <div class="hero-card"><div class="big">🎓</div><h3><span class="lang-en">Every Student Matters</span><span class="lang-te">ప్రతి విద్యార్థి ముఖ్యం</span></h3><p><span class="lang-en">Knowledge • Character • Confidence</span><span class="lang-te">జ్ఞానం • వ్యక్తిత్వం • ఆత్మవిశ్వాసం</span></p></div>
+</div></section>
+<div class="quick">
+ <article><b><span class="lang-en">Our School</span><span class="lang-te">మా పాఠశాల</span></b><span><span class="lang-en">Zilla Parishad High School, Sunket</span><span class="lang-te">జిల్లా పరిషత్ ఉన్నత పాఠశాల, సుంకెట్</span></span></article>
+ <article><b><span class="lang-en">Headmaster</span><span class="lang-te">ప్రధానోపాధ్యాయులు</span></b><span>PEDDI SANTOSH KUMAR</span></article>
+ <article><b><span class="lang-en">Get in Touch</span><span class="lang-te">సంప్రదించండి</span></b><span>sunketzphs@gmail.com</span></article>
+</div>
+<section id="about"><div class="container about-grid">
+ <div><span class="section-tag"><span class="lang-en">ABOUT OUR SCHOOL</span><span class="lang-te">మా పాఠశాల గురించి</span></span><h2 class="section-title"><span class="lang-en">Building knowledge and shaping futures</span><span class="lang-te">జ్ఞానాన్ని పెంపొందిస్తూ భవిష్యత్తును తీర్చిదిద్దుతూ</span></h2>
+ <p class="lead"><span class="lang-en">ZPHS Sunket is a school community dedicated to learning and the all-round development of students. This website is a place for parents, students and the community to find school information and updates.</span><span class="lang-te">ZPHS సుంకెట్ విద్యార్థుల అభ్యాసం మరియు సమగ్ర అభివృద్ధికి అంకితమైన పాఠశాల. తల్లిదండ్రులు, విద్యార్థులు మరియు సమాజం పాఠశాల సమాచారం, తాజా వివరాలను తెలుసుకునేందుకు ఈ వెబ్‌సైట్ ఉపయోగపడుతుంది.</span></p>
+ </div>
+ <div class="quote"><strong><span class="lang-en">Our commitment</span><span class="lang-te">మా నిబద్ధత</span></strong><p><span class="lang-en">To encourage curiosity, nurture good values and help every student move forward with confidence.</span><span class="lang-te">ఆసక్తిని ప్రోత్సహించడం, మంచి విలువలను పెంపొందించడం మరియు ప్రతి విద్యార్థి ఆత్మవిశ్వాసంతో ముందుకు సాగేందుకు సహాయపడటం.</span></p></div>
+</div></section>
+<section class="soft" id="academics"><div class="container">
+ <span class="section-tag"><span class="lang-en">LEARNING AT ZPHS SUNKET</span><span class="lang-te">ZPHS సుంకెట్‌లో అభ్యాసం</span></span><h2 class="section-title"><span class="lang-en">Learning and development</span><span class="lang-te">విద్య మరియు అభివృద్ధి</span></h2>
+ <p class="lead"><span class="lang-en">A supportive learning environment helps students build strong foundations and discover their strengths.</span><span class="lang-te">విద్యార్థులు పటిష్టమైన పునాదులు నిర్మించుకోవడానికి, తమ ప్రతిభను గుర్తించడానికి సహాయకరమైన అభ్యాస వాతావరణం తోడ్పడుతుంది.</span></p>
+ <div class="cards">
+  <article class="card"><div class="icon">📚</div><h3><span class="lang-en">Academic Learning</span><span class="lang-te">విద్యా అభ్యాసం</span></h3><p><span class="lang-en">Encouraging subject knowledge, reading habits and continuous learning.</span><span class="lang-te">విషయ పరిజ్ఞానం, పఠన అలవాట్లు మరియు నిరంతర అభ్యాసాన్ని ప్రోత్సహించడం.</span></p></article>
+  <article class="card"><div class="icon">🔬</div><h3><span class="lang-en">Practical Skills</span><span class="lang-te">ప్రయోగాత్మక నైపుణ్యాలు</span></h3><p><span class="lang-en">Learning through exploration, activities and hands-on experiences.</span><span class="lang-te">పరిశీలన, కార్యక్రమాలు మరియు ఆచరణాత్మక అనుభవాల ద్వారా నేర్చుకోవడం.</span></p></article>
+  <article class="card"><div class="icon">🌱</div><h3><span class="lang-en">Values and Wellbeing</span><span class="lang-te">విలువలు మరియు శ్రేయస్సు</span></h3><p><span class="lang-en">Developing responsibility, respect, teamwork and confidence.</span><span class="lang-te">బాధ్యత, గౌరవం, జట్టుకృషి మరియు ఆత్మవిశ్వాసాన్ని పెంపొందించడం.</span></p></article>
+ </div>
+</div></section>
+<section id="staff"><div class="container">
+ <span class="section-tag"><span class="lang-en">SCHOOL LEADERSHIP</span><span class="lang-te">పాఠశాల నాయకత్వం</span></span><h2 class="section-title"><span class="lang-en">Headmaster</span><span class="lang-te">ప్రధానోపాధ్యాయులు</span></h2>
+ <div class="head-card"><div class="avatar">PSK</div><div><h3>PEDDI SANTOSH KUMAR</h3><p><span class="lang-en">Headmaster · ZPHS Sunket</span><span class="lang-te">ప్రధానోపాధ్యాయులు · ZPHS సుంకెట్</span></p></div></div>
+ <p class="lead" style="margin-top:18px"><span class="lang-en">Teacher and staff profiles can be added here after the school verifies the names, designations and photographs.</span><span class="lang-te">పాఠశాల ద్వారా పేర్లు, హోదాలు మరియు ఫోటోలు నిర్ధారించిన తర్వాత ఉపాధ్యాయులు మరియు సిబ్బంది వివరాలను ఇక్కడ చేర్చవచ్చు.</span></p>
+</div></section>
+<section class="soft" id="updates"><div class="container">
+ <span class="section-tag"><span class="lang-en">LATEST INFORMATION</span><span class="lang-te">తాజా సమాచారం</span></span><h2 class="section-title"><span class="lang-en">Announcements and updates</span><span class="lang-te">ప్రకటనలు మరియు తాజా వివరాలు</span></h2>
+ <div class="notice"><strong><span class="lang-en">School announcements will appear here.</span><span class="lang-te">పాఠశాల ప్రకటనలు ఇక్కడ పొందుపరచబడతాయి.</span></strong><p><span class="lang-en">Please add only verified notices, dates and instructions issued by the school. Update this section whenever a new announcement is approved.</span><span class="lang-te">పాఠశాల ద్వారా జారీ చేయబడిన ధృవీకరించిన ప్రకటనలు, తేదీలు మరియు సూచనలను మాత్రమే ఇక్కడ చేర్చండి. కొత్త ప్రకటన ఆమోదించబడినప్పుడు ఈ విభాగాన్ని నవీకరించండి.</span></p></div>
+</div></section>
+<section id="gallery"><div class="container">
+ <span class="section-tag"><span class="lang-en">SCHOOL LIFE</span><span class="lang-te">పాఠశాల జీవితం</span></span><h2 class="section-title"><span class="lang-en">Photo gallery</span><span class="lang-te">ఫోటో గ్యాలరీ</span></h2>
+ <p class="lead"><span class="lang-en">Add approved photographs of the campus, classroom activities, celebrations and student achievements.</span><span class="lang-te">పాఠశాల ప్రాంగణం, తరగతి గది కార్యక్రమాలు, వేడుకలు మరియు విద్యార్థుల విజయాల ఫోటోలను ఇక్కడ చేర్చండి.</span></p>
+ <div class="gallery-grid"><div class="gallery-slot"><div><span>🏫</span><span class="lang-en">School building photo</span><span class="lang-te">పాఠశాల భవనం ఫోటో</span></div></div><div class="gallery-slot"><div><span>👩‍🏫</span><span class="lang-en">Classroom activities</span><span class="lang-te">తరగతి గది కార్యక్రమాలు</span></div></div><div class="gallery-slot"><div><span>🏆</span><span class="lang-en">Student achievements</span><span class="lang-te">విద్యార్థుల విజయాలు</span></div></div></div>
+</div></section>
+<section class="soft" id="contact"><div class="container">
+ <span class="section-tag"><span class="lang-en">GET IN TOUCH</span><span class="lang-te">మమ్మల్ని సంప్రదించండి</span></span><h2 class="section-title"><span class="lang-en">Contact ZPHS Sunket</span><span class="lang-te">ZPHS సుంకెట్‌ను సంప్రదించండి</span></h2>
+ <div class="contact-grid">
+  <div class="contact-box"><h3><span class="lang-en">School information</span><span class="lang-te">పాఠశాల సమాచారం</span></h3><p><strong><span class="lang-en">Address:</span><span class="lang-te">చిరునామా:</span></strong><br>Sunket, Telangana, India</p><p><strong><span class="lang-en">Email:</span><span class="lang-te">ఇమెయిల్:</span></strong><br><a href="mailto:sunketzphs@gmail.com">sunketzphs@gmail.com</a></p><p><strong><span class="lang-en">Headmaster:</span><span class="lang-te">ప్రధానోపాధ్యాయులు:</span></strong><br>PEDDI SANTOSH KUMAR</p></div>
+  <div class="contact-box"><h3><span class="lang-en">Send an email</span><span class="lang-te">ఇమెయిల్ పంపండి</span></h3><p><span class="lang-en">For school-related enquiries, please write to the official school email address.</span><span class="lang-te">పాఠశాలకు సంబంధించిన వివరాల కోసం అధికారిక పాఠశాల ఇమెయిల్ చిరునామాకు సందేశం పంపండి.</span></p><a class="btn btn-gold" href="mailto:sunketzphs@gmail.com?subject=Enquiry%20for%20ZPHS%20Sunket"><span class="lang-en">Email the School</span><span class="lang-te">పాఠశాలకు ఇమెయిల్ పంపండి</span></a></div>
+ </div>
+</div></section>
+</main>
+<footer><strong>ZPHS SUNKET</strong><p><span class="lang-en">Learning • Growing • Achieving</span><span class="lang-te">నేర్చుకుందాం • ఎదుగుదాం • సాధిద్దాం</span></p><p>© <span id="year"></span> ZPHS Sunket. <span class="lang-en">School website.</span><span class="lang-te">పాఠశాల వెబ్‌సైట్.</span></p></footer>
+<script>
+const btn=document.getElementById('languageButton');
+btn.addEventListener('click',()=>{const telugu=!document.body.classList.contains('te');document.body.classList.toggle('te',telugu);document.documentElement.lang=telugu?'te':'en';btn.textContent=telugu?'English':'తెలుగు';});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
